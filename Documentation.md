@@ -1,11 +1,11 @@
-## Overview
+# Overview
 SQL Power Doc is a collection of Windows PowerShell scripts and modules that discover, document, and diagnose SQL Server instances and their underlying Windows OS & machine configurations. SQL Power Doc works with all versions of SQL Server from SQL Server 2000 through 2012, and all versions of Windows Server and consumer Windows Operating Systems (e.g. XP) from Windows 2000 through Windows Server 2012 and Windows 8. SQL Power Doc is also capable of documenting Windows Azure SQL Databases.
 
-## Guides & Documentation
-### What's Documented
+# Guides & Documentation
+## What's Documented
 * SQL Power Doc collects exhaustive information about your SQL Server instances - more than any other documentation tool period. Here's the complete list.
 
-### SQL Power Doc Requirements
+## SQL Power Doc Requirements
 * Start here for a complete list of what's required to use SQL Power Doc
 
 ### How To Guide For PowerShell Beginners
