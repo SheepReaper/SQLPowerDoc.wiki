@@ -1,3 +1,4 @@
+# Change History
 ## Version 1.0.2.2
 Updates to SqlServerInventory.psm1 module
 Added version for SQL 2014 
