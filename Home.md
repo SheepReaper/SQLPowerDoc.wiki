@@ -45,3 +45,8 @@ SQL Power Doc is a collection of Windows PowerShell scripts and modules that dis
 
 *   The NetShell module included with SQL Power Doc is distributed with permission from [Chris Dent](http://www.indented.co.uk/)
 *   The inspiration for several of the diagnostic checks in SQL Power Doc came from Brent Ozar Unlimited's [sp_Blitz™](http://www.brentozar.com/blitz/) stored procedure. While they do similar things, sp_Blitz™ looks at some things that are beyond the scope of SQL Power Doc. If you've looking to squeeze every bit of performance out of a SQL Server instance sp_Blitz™ is a great resource to check out.
+
+## <font size="5">Post-Acknowledgements and Attributions!</font>
+*   This repository was cloned from [kendalvandyke] (http://sqlpowerdoc.codeplex.com/), the original author of SQLPowerDoc. Codeplex is currently in the process of shutting down. I cloned this project (and its wiki) with the intention of preserving a wonderful tool that I recently discovered. While the original author had permission to use NetShell by Chris Dent, I do not. As such, while still in the current source, I intend to remove the use of NetShell. Eventually.
+*   I will also not provide a branch for the 1.0.0.0 - 1.0.2.2 releases as they depend on NetShell (Due to the way GitHub works, I can't prevent anyone from downloading the initial commits that contain them, but it is not my intent to re-release said releases).
+*   As per the first 2 points, the first release from this repo will have a different version numbering scheme and will not have NetShell included.
